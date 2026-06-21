@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jual Mobil Anda - Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="jual.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Formulir Jual Mobil</h1>
+            <h2><a class="logo">Garasi <span>Impian</span></a></h2>
+            <p>Isi detail di bawah ini untuk mengiklankan mobil Anda di platform kami.</p>
+        </header>
+
+       <form action="jual.php" method="POST" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Informasi Utama Mobil</legend>
+                <div class="form-group">
+                    <label for="brand">Merk Mobil</label>
+                    <input type="text" id="brand" name="brand" placeholder="Contoh: Toyota, Honda, Suzuki" required>
+                </div>
+                <div class="form-group">
+                    <label for="model">Model Mobil</label>
+                    <input type="text" id="model" name="model" placeholder="Contoh: Avanza, Brio, Ertiga" required>
+                </div>
+                <div class="form-group">
+                    <label for="year">Tahun Produksi</label>
+                    <input type="number" id="year" name="year" placeholder="Contoh: 2021" min="1950" max="2025" required>
+                </div>
+                <div class="form-group">
+                    <label for="price">Harga Jual (Rp)</label>
+                    <input type="number" id="price" name="price" placeholder="Masukkan harga dalam Rupiah" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Spesifikasi Teknis</legend>
+                <div class="form-group">
+                    <label for="transmission">Transmisi</label>
+                    <select id="transmission" name="transmission" required>
+                        <option value="" disabled selected>Pilih Jenis Transmisi</option>
+                        <option value="otomatis">Otomatis</option>
+                        <option value="manual">Manual</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="fuel">Bahan Bakar</label>
+                    <select id="fuel" name="fuel" required>
+                        <option value="" disabled selected>Pilih Jenis Bahan Bakar</option>
+                        <option value="bensin">Bensin</option>
+                        <option value="diesel">Diesel</option>
+                        <option value="listrik">Listrik</option>
+                        <option value="hybrid">Hybrid</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mileage">Jarak Tempuh (km)</label>
+                    <input type="number" id="mileage" name="mileage" placeholder="Contoh: 50000" required>
+                </div>
+                 <div class="form-group">
+                    <label for="color">Warna Mobil</label>
+                    <input type="text" id="color" name="color" placeholder="Contoh: Hitam, Putih, Silver" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Deskripsi dan Foto</legend>
+                <div class="form-group">
+                    <label for="description">Deskripsi Tambahan</label>
+                    <textarea id="description" name="description" rows="5" placeholder="Jelaskan kondisi mobil, riwayat servis, atau fitur unggulan lainnya."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="photos">Unggah Foto Mobil</label>
+                    <input type="file" id="photos" name="photos[]" accept="image/*" multiple>
+                    <small>Anda bisa memilih lebih dari satu foto.</small>
+                </div>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Informasi Kontak Penjual</legend>
+                <div class="form-group">
+                    <label for="seller-name">Nama Lengkap Anda</label>
+                    <input type="text" id="seller-name" name="seller_name" placeholder="Masukkan nama lengkap Anda" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon (WhatsApp)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Contoh: 081234567890" required>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Kirim Iklan Mobil</button>
+            <button onclick="window.location.href='menu.php'" class="login-button">Kembali</button>
+        </form>
+    </div>
+
+</body>
+</html>

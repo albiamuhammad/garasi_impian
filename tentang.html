@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Jual Beli Mobil</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #297eee;
+            --secondary-color: #e2e2e2;
+            --dark-color: #3b4192;
+            --light-color: #fff;
+            --accent-color: #ff9800;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            background-color: var(--secondary-color);
+            color: var(--dark-color);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--dark-color);
+            color: var(--light-color);
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        header .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--light-color);
+            text-decoration: none;
+        }
+
+        header .logo span {
+            color: var(--primary-color);
+        }
+
+        .about-section {
+            padding: 60px 0;
+            background-color: var(--light-color);
+        }
+
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            text-align: center;
+        }
+
+        .about-content h1 {
+            font-size: 2.8rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .about-content .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .about-content .image-gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .mission-vision {
+            background-color: var(--secondary-color);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .mission-vision h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .mission-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--light-color);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            max-width: 450px;
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #666;
+        }
+
+        .team-section {
+            padding: 60px 0;
+            background-color: var(--light-color);
+            text-align: center;
+        }
+
+        .team-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: var(--dark-color);
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .member-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 250px;
+        }
+
+        .member-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--primary-color);
+        }
+
+        .member-card h4 {
+            font-size: 1.2rem;
+            color: var(--dark-color);
+            margin-bottom: 5px;
+        }
+
+        .member-card p {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        footer {
+            background: var(--dark-color);
+            color: var(--light-color);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .about-content h1 {
+                font-size: 2rem;
+            }
+            
+            .mission-vision h2, .team-section h2 {
+                font-size: 1.8rem;
+            }
+
+            .mission-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+         .login-button {
+        padding: 8px 15px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 8px;
+        background-color: #007bff;
+        color: white;
+    }
+
+    .login-button:hover {
+        background-color: #0056b3;
+    }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Garasi <span>Impian</span></a>
+        </div><button onclick="window.location.href='menu.php'" class="login-button">Kembali</button></div>
+            </header>
+
+    <main>
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h1>Tentang Kami</h1>
+                    <p>
+                        Selamat datang di Garasi Impian, platform terpercaya untuk jual beli mobil bekas berkualitas. Kami didirikan dengan satu tujuan: menyederhanakan proses jual beli mobil agar menjadi pengalaman yang *transparan, mudah, dan aman bagi semua orang*. Kami bukan sekadar platform, kami adalah mitra Anda dalam menemukan kendaraan impian atau menjual mobil Anda dengan harga terbaik.
+                    </p>
+                    <div class="image-gallery">
+                        <img src="tntng kmi.jpeg" alt="Mobil modern di perkotaan">
+                        <img src="jabat-tangan.jpg" alt="Jabat tangan saat kesepakatan">
+                        <img src="infeksi.jpeg" alt="Inspeksi mobil">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission-vision">
+            <div class="container">
+                <h2>Misi & Visi Kami</h2>
+                <div class="mission-cards">
+                    <div class="card">
+                        <h3>Misi</h3>
+                        <p>
+                            Menyediakan platform yang inovatif dan andal untuk mempertemukan penjual dan pembeli mobil secara efisien. Kami berkomitmen untuk menjamin kualitas dan transparansi informasi setiap kendaraan yang terdaftar, serta memberikan layanan pelanggan yang prima untuk memastikan kepuasan setiap pengguna.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>Visi</h3>
+                        <p>
+                            Menjadi penjualan dalam industri jual beli mobil bekas di Indonesia. Kami bercita-cita untuk membangun komunitas yang saling percaya, di mana setiap transaksi dilakukan dengan integritas dan kemudahan, serta menjadi sumber informasi utama bagi para pecinta otomotif.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Garasi Impian. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

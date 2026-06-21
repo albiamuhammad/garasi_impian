@@ -1,0 +1,109 @@
+/* --- Pengaturan Dasar & Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    min-height: 100vh;
+    background: linear-gradient(135deg, #29709c, #290177); /* Gradien biru ke ungu */
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* --- Kontainer Utama --- */
+.container {
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1); /* Efek kaca transparan */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* --- Header & Judul --- */
+header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+header .slogan {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+/* --- Tombol Menu --- */
+.menu-utama {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Jarak antar tombol */
+}
+
+.tombol {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 15px 20px;
+    border-radius: 50px; /* Membuat tombol berbentuk pil */
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: 2px solid transparent;
+    transition: all 0.3s ease; /* Transisi halus untuk hover */
+}
+
+.tombol:hover {
+    transform: translateY(-5px); /* Efek sedikit terangkat saat disentuh */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border-color: #ffc300;
+}
+
+/* Tombol Aksi Utama (Call to Action) */
+.tombol-utama {
+    background-color: #ffc300; /* Warna kuning cerah */
+    color: #14213d; /* Warna teks gelap agar kontras */
+    border-color: #ffc300;
+}
+
+.tombol-utama:hover {
+    background-color: #ffd60a;
+    border-color: #ffd60a;
+}
+
+/* --- Footer --- */
+footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* --- Media Query untuk Perangkat Mobile --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header .slogan {
+        font-size: 1rem;
+    }
+
+    .tombol {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+}

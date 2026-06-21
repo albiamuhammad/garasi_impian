@@ -1,0 +1,160 @@
+/* Pengaturan Dasar dan Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #2359c4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+header .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--light-color);
+            text-decoration: none;
+        }
+
+        header .logo span {
+            color: var(--primary-color);
+        }
+/* Kontainer Utama Formulir */
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 800px;
+}
+
+/* Header Formulir */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #7f8c8d;
+}
+
+/* Fieldset untuk Mengelompokkan Input */
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    font-weight: 600;
+    color: #34495e;
+    padding: 0 10px;
+    font-size: 1.1em;
+}
+
+/* Grup Form (Label + Input) */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Styling untuk semua jenis input */
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box; /* Penting agar padding tidak menambah lebar */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efek saat input dipilih (focus) */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+/* Styling khusus untuk input file */
+input[type="file"] {
+    border: none;
+    padding: 0;
+}
+
+input[type="file"]::file-selector-button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background-color: #2980b9;
+}
+
+/* Teks kecil di bawah input file */
+small {
+    display: block;
+    margin-top: 5px;
+    color: #95a5a6;
+}
+
+/* Tombol Kirim */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #219653;
+    transform: translateY(-2px);
+}
+button {
+    background-color: #1b68b9;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+     justify-content: space-between; /* Teks kiri, tombol kanan */
+        align-items: center;            /* Sejajarkan vertikal */
+}

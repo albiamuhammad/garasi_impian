@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #092c4d;
+    color: #fff;
+    text-align: center;
+        display: flex;
+        justify-content: space-between; /* Teks kiri, tombol kanan */
+        align-items: center;            /* Sejajarkan vertikal */
+        padding: 10px 20px;
+
+    }
+
+    .login-button {
+        padding: 8px 15px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 8px;
+        background-color: #007bff;
+        color: white;
+    }
+
+    .login-button:hover {
+        background-color: #0056b3;
+    }
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2em;
+    gap: 20px;
+}
+
+.car-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 1.5em;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.car-card h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+.car-card .price {
+    font-weight: bold;
+    color: #08069b;
+    font-size: 1.2em;
+}
+
+button {
+    background-color: #1b68b9;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background-color: #092c4d;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white-color)
+}
